@@ -1,7 +1,8 @@
 {
   "expo": {
-    "name": "Tendo-cosmetics",
+    "name": "Tendo Cosmetics",
     "slug": "Tendo-cosmetics",
+    "scheme": "tendocosmetics",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -10,8 +11,9 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.zero665.tendocosmetics",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#F6E6E8",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
@@ -20,6 +22,30 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-status-bar",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Choose product photos to add them to the Tendo shop.",
+          "cameraPermission": "Allow Tendo Cosmetics to take product photos.",
+          "microphonePermission": false
+        }
+      ],
+      "expo-secure-store",
+      "expo-web-browser"
+    ],
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "b23033aa-bbdc-4fd6-9b6c-8ac28807c361"
+      }
     }
   }
 }
